@@ -143,11 +143,18 @@ function renderResearch(researchs) {
 
 function renderHome(intro) {
     const container = document.getElementById('intro');
-    if (!container) {
+    if (!container || !intro || intro.length === 0) {
         return;
     }
 
-    container.innerHTML = intro.map(item => `<p>${item.content}</p>`).join('');
+    const item = intro[0];
+    container.innerHTML = `
+        <p class="intro-cn">${item.content || ''}</p>
+        ${item.content_en ? `
+            <div class="intro-divider"></div>
+            <p class="intro-en">${item.content_en}</p>
+        ` : ''}
+    `;
 }
 
 function renderPublicationLink(doi) {
