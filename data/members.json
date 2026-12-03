@@ -143,6 +143,16 @@
         "status": "active"
     },
     {
+        "name": "保沣书",
+        "name_en": "Fengshu Bao",
+        "degree": "硕士",
+        "grade": "26级",
+        "email": "2395805375@qq.com",
+        "interest": "理论生态学",
+        "image": "../images/members/保沣书.jpg",
+        "status": "active"
+    },
+    {
         "name": "马博璇",
         "name_en": "Boxuan Ma",
         "degree": "本科",
